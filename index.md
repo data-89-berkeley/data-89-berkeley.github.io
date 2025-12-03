@@ -6,7 +6,7 @@ nav_exclude: true
 
 # Data 89: Mathematical and Graphical Foundations of Probability
 
-<img src="panda-logo.png" alt="Data 100 Logo" class="centered-icon" />
+<img src="dsus-logo.png" alt="Data Science Undergraduate Studies Logo" class="centered-icon" />
 
 ## Course Description
 
