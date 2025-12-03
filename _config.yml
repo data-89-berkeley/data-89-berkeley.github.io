@@ -1,0 +1,14 @@
+title: Data 89
+description: Mathematical and Graphical Foundations of Probability
+author: UC Berkeley
+baseurl: ~ # the subpath of your site, e.g. /blog
+url: 'https://data89.org' # the base hostname & protocol for your site, e.g. http://example.com
+
+# Theme settings
+remote_theme: "just-the-docs/just-the-docs@v0.10.1"
+plugins:
+  - jekyll-remote-theme
+color_scheme: light
+search_enabled: true
+permalink: pretty
+favicon_ico: "dsus-logo.png"
