@@ -11,4 +11,4 @@ plugins:
 color_scheme: light
 search_enabled: true
 permalink: pretty
-favicon_ico: "dsus-logo.png"
+favicon_ico: "favicon.png"
